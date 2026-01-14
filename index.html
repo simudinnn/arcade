@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arcade Access Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Outer desktop wrapper -->
+  <div class="page-shell">
+    <!-- Simple mode toggle outside the phone frame -->
+    <div class="mode-toggle-bar">
+      <span class="mode-label">View mode:</span>
+      <label class="mode-switch">
+        <span>User</span>
+        <label class="switch">
+          <input type="checkbox" id="modeToggle">
+          <span class="slider"></span>
+        </label>
+        <span>Admin</span>
+      </label>
+    </div>
+
+    <!-- Centered device frame -->
+    <div class="device-wrapper">
+      <div class="device-frame">
+        <!-- Status bar (fake) -->
+        <div class="status-bar">
+          <div class="status-time" id="statusTime">9:41</div>
+          <div class="status-icons">
+            <span class="status-dot"></span>
+            <span class="status-bar-signal"></span>
+            <span class="status-bar-battery"></span>
+          </div>
+        </div>
+
+        <!-- App container where all screens are rendered -->
+        <div id="app"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal root (overlays on top of app) -->
+  <div id="modal-root" class="modal-root hidden"></div>
+
+  <!-- Toast notifications -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
